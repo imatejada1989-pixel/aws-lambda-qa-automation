@@ -1,0 +1,5 @@
+{
+  "version": "2.0",
+  "routeKey": "POST /qa",
+  "body": "{\"drafts\":[{\"draft_id\":\"API-001\",\"platform\":\"instagram\",\"caption\":\"Try our new dessert menu. Visit us this weekend.\",\"hashtags\":[\"#dessert\"]}]}"
+}
