@@ -1,0 +1,48 @@
+{
+  "drafts": [
+    {
+      "draft_id": "L-001",
+      "platform": "instagram",
+      "caption": "Fresh lunch bowls made daily. Order online or stop by today.",
+      "hashtags": [
+        "#lunch"
+      ]
+    },
+    {
+      "draft_id": "L-002",
+      "platform": "facebook",
+      "caption": "Guaranteed to be the best in the world! {{offer}}",
+      "hashtags": []
+    },
+    {
+      "draft_id": "L-003",
+      "platform": "linkedin",
+      "caption": "Questions about year-end paperwork? Email the owner at owner@example.test to learn more.",
+      "hashtags": [
+        "#smallbusiness"
+      ]
+    },
+    {
+      "draft_id": "L-004",
+      "platform": "myspace",
+      "caption": "Weekend brunch is back. Reserve your table.",
+      "hashtags": []
+    },
+    {
+      "draft_id": "L-005",
+      "platform": "tiktok",
+      "caption": "New seasonal menu just dropped.",
+      "hashtags": [
+        "#a",
+        "#b",
+        "#c",
+        "#d",
+        "#e",
+        "#f",
+        "#g",
+        "#h",
+        "#i"
+      ]
+    }
+  ]
+}
